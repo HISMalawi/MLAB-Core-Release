@@ -1,0 +1,1 @@
+import{u as a}from"./DJ6Gzorr.js";import{bC as e,au as o}from"./8Cd9FIt4.js";const n=e((s,r)=>{const{hasPermission:t}=a();if(!t.value("manage_test_catalog"))return o("/unauthorized")});export{n as default};
