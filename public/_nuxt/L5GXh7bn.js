@@ -1,0 +1,1 @@
+import{u as o}from"./DQpf5X33.js";import{bL as e,av as r}from"./DUB_dEgS.js";const u=e((i,s)=>{const{hasPermission:a}=o();if(!a.value("manage_lab_configurations"))return r("/unauthorized")});export{u as default};

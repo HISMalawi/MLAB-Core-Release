@@ -1,0 +1,1 @@
+import{bL as a,bM as s,u,k as r,a2 as n,av as t}from"./DUB_dEgS.js";const c=a(()=>{const{authenticated:e}=s(u());if(r("token").value&&(e.value=!0),e){const{route:o}=n();t(o)}else return t("/")});export{c as default};

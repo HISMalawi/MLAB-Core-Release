@@ -1,0 +1,1 @@
+import{u as a}from"./DQpf5X33.js";import{bL as e,av as o}from"./DUB_dEgS.js";const u=e((s,r)=>{const{hasPermission:t}=a();if(!t.value("manage_test_catalog"))return o("/unauthorized")});export{u as default};
