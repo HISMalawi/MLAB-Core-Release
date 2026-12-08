@@ -1,0 +1,1 @@
+import{u as o}from"./jQxkfaq_.js";import{bM as e,aw as r}from"./h8IVSe9i.js";const u=e((i,s)=>{const{hasPermission:a}=o();if(!a.value("manage_lab_configurations"))return r("/unauthorized")});export{u as default};

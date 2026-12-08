@@ -1,0 +1,1 @@
+import{bM as a,bN as s,m as u,y as r,a3 as n,aw as t}from"./h8IVSe9i.js";const c=a(()=>{const{authenticated:e}=s(u());if(r("token").value&&(e.value=!0),e){const{route:o}=n();t(o)}else return t("/")});export{c as default};

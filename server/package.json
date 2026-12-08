@@ -1,6 +1,6 @@
 {
   "name": "IBLIS-prod",
-  "version": "v3.4.3",
+  "version": "v3.4.3-beta",
   "type": "module",
   "private": true,
   "dependencies": {

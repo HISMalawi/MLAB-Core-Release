@@ -1,0 +1,1 @@
+import{u as a}from"./jQxkfaq_.js";import{bM as e,aw as o}from"./h8IVSe9i.js";const u=e((s,r)=>{const{hasPermission:t}=a();if(!t.value("manage_test_catalog"))return o("/unauthorized")});export{u as default};
