@@ -1,0 +1,1 @@
+import{u as o}from"./DFI88Gz1.js";import{bM as e,aw as r}from"./3xrDnkdq.js";const u=e((i,s)=>{const{hasPermission:a}=o();if(!a.value("manage_lab_configurations"))return r("/unauthorized")});export{u as default};

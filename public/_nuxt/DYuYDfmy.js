@@ -1,0 +1,1 @@
+import{_ as n}from"./Uy19wtdC.js";import{d as _,o as c,c as a,e as o,bO as s}from"./3xrDnkdq.js";const p={class:"bg-white"},f=_({__name:"default",setup(r){return(m,d)=>{const t=n,e=s;return c(),a("div",p,[o(t),o(e)])}}});export{f as default};

@@ -1,0 +1,1 @@
+import{aY as f,aj as d}from"./3xrDnkdq.js";function s({container:e,accept:t,walk:n,enabled:a}){f(()=>{let r=e.value;if(!r||a!==void 0&&!a.value)return;let c=d(e);if(!c)return;let i=Object.assign(o=>t(o),{acceptNode:t}),l=c.createTreeWalker(r,NodeFilter.SHOW_ELEMENT,i,!1);for(;l.nextNode();)n(l.currentNode)})}export{s as i};

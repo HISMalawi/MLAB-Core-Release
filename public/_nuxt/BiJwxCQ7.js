@@ -1,0 +1,1 @@
+import{u as a}from"./DFI88Gz1.js";import{bM as t,aw as o}from"./3xrDnkdq.js";const i=t((n,s)=>{const{hasPermission:e}=a();if(!e.value("view_stock_management")&&!e.value("manage_stock_management"))return o("/unauthorized")});export{i as default};
